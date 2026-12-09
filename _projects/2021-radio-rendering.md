@@ -33,10 +33,10 @@ I redid the pin analysis, this time including the updated reactions from the ove
 
 Here are the results of these calculations displayed in a table, along with the updated FOS for the truss. 2.14 is within our allowable range of >2.0.
 
-![force table]({{ "/assets/images/force-table-and-fos" | relative_url }})
+![force table]({{ "/assets/images/force-table-and-fos.png" | relative_url }})
 
 Finally, the unit load method was used to check the overall deflection of the truss. Since the bridge is supported on either end, the maximum deflection occurs in the center. I placed a 1 kN load at that point and calculated the forces in each member, omitting zero force members for simplicity. The final results were displayed in a table. Using these values, I used the unit load formula for deflection to find delta. With a maximum deflection of 11.99 mm, this truss design meets the deflection requirement of >25 mm, thus meeting all of the given design requirements.
 
-![unit load]({{ "/assets/images/unit-load" | relative_url }})
+![unit load]({{ "/assets/images/unit-load.png" | relative_url }})
 
 If I were to iterate upon this design, I would consider choosing thinner beams for the members that don't carry as much load. I based this design on the maximum load and applied that cross sectional area to every beam, however, this is technically unnecessary and slightly inefficient. I would also consider looking into different materials I could use; if given an unlimited budget, I could pick a material with an even higher strength to weight ratio than structural steel, leading to a lighter and thus more efficient design.
