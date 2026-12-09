@@ -35,7 +35,7 @@ Here are the results of these calculations displayed in a table, along with the 
 
 ![force table]({{ "/assets/images/force-table-and-fos.png" | relative_url }})
 
-Finally, the unit load method was used to check the overall deflection of the truss. Since the bridge is supported on either end, the maximum deflection occurs in the center. I placed a 1 kN load at that point and calculated the forces in each member, omitting zero force members for simplicity. The final results were displayed in a table. Using these values, I used the unit load formula for deflection to find delta. With a maximum deflection of 11.99 mm, this truss design meets the deflection requirement of >25 mm, thus meeting all of the given design requirements.
+Finally, the unit load method was used to check the overall deflection of the truss. Since the bridge is supported on either end, the maximum deflection occurs in the center. I placed a 1 kN load at that point and calculated the forces in each member, omitting zero force members for simplicity. The final results were displayed in a table. Using these values, I used the unit load formula for deflection to find delta. With a maximum deflection of 11.99 mm, this truss design meets the deflection requirement of <25 mm, thus meeting all of the given design requirements.
 
 ![unit load]({{ "/assets/images/unit-load.png" | relative_url }})
 
