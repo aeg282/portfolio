@@ -15,6 +15,10 @@ For my design, I chose a Pratt bridge design which features 4 panels: 2 triangul
 
 ![FBD of bridge]({{ "/assets/images/FBD.png" | relative_url }})}
 
+Static equilibrium analysis was then performed on each pin. Self-weight was neglected in this initial analysis since I didn't yet have a baseline area for the cross section of each member. The max weight was noted to be 9.00 kN in compression.
+
+![FBD of bridge]({{ "/assets/images/pins-no-self-weight.png" | relative_url }})}
+
 
 For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
 
