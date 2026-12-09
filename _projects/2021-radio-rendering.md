@@ -25,16 +25,18 @@ Next, I calculated a cross sectional shape and area based on the initial pin ana
 
 I then used these dimensions and material properties to find the mass and weight of each type of member - horizontal, vertical, and diagonal. Half of the weight of each member was applied to each pin supporting it to obtain the effective load from weight per pin. These quantities were summed up to obtain the total mass and weight of one half of the bridge: 25.37 kg and 248.63 N, respectively.
 
-![mass]({{ "/assets/images/mass-and-weight.png" | relative_url }})
+![mass and weight]({{ "/assets/images/mass-and-weight.png" | relative_url }})
 
 I redid the pin analysis, this time including the updated reactions from the overall weight of the bridge and adding the effective load from the weights of each member to each pin. These results ended up being only a bit higher than those from the initial analysis, showing that the applied load will typically overpower the load from the weight of the truss when using a realistic load case and material.
 
-![mass]({{ "/assets/images/pins-self-weight.png" | relative_url }})
+![self weight]({{ "/assets/images/pins-self-weight.png" | relative_url }})
 
 Here are the results of these calculations displayed in a table, along with the updated FOS for the truss. 2.14 is within our allowable range of >2.0.
 
-![mass]({{ "/assets/images/force-table-and-fos" | relative_url }})
+![force table]({{ "/assets/images/force-table-and-fos" | relative_url }})
 
 Finally, the unit load method was used to check the overall deflection of the truss. Since the bridge is supported on either end, the maximum deflection occurs in the center. I placed a 1 kN load at that point and calculated the forces in each member, omitting zero force members for simplicity. The final results were displayed in a table. Using these values, I used the unit load formula for deflection to find delta. With a maximum deflection of 11.99 mm, this truss design meets the deflection requirement of >25 mm, thus meeting all of the given design requirements.
+
+![unit load]({{ "/assets/images/unit-load" | relative_url }})
 
 If I were to iterate upon this design, I would consider choosing thinner beams for the members that don't carry as much load. I based this design on the maximum load and applied that cross sectional area to every beam, however, this is technically unnecessary and slightly inefficient. I would also consider looking into different materials I could use; if given an unlimited budget, I could pick a material with an even higher strength to weight ratio than structural steel, leading to a lighter and thus more efficient design.
