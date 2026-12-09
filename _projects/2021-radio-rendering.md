@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
+title: Truss Bridge Design
+description: ENGRD 2020 portfolio design project
 technologies:
-  - Autodesk Fusion
+  - n/a
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
