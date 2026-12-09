@@ -5,12 +5,16 @@ description: ENGRD 2020 portfolio design project
 technologies:
   - n/a
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+image: /assets/images/Howe_Truss_Train_Trestle.jpg
+imagealt: Truss Bridge Picture
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+For ENGRD 2020: Statics and Mechanics of Solids, I was tasked with designing a truss bridge capable of withstanding a 30 kN uniformly distributed pedestrian load. The bridge must span 12 meters, be between 2 and 3 meters tall, and 2 meters wide. The final factor of safety could be no lower than 2, and the maximum allowable vertical deflection was 25 mm, occurring at the center. Self weight was considered, buckling was not.
+
+For my design, I chose a Pratt bridge design which features 4 panels: 2 triangular panels on the ends and 2 square panels in the center. Each panel had a uniform width of 3 meters, and the truss itself had a height of 2.5 meters. The total 30 kN load was distributed among 2 of these trusses, making the total load per truss 15 kN. This load was then further distributed among each pin, with the middle pins carrying twice as much load as the outer ones.
+
+![FBD of bridge]({{ "/assets/images/FBD.png" | relative_url }})}
+
 
 For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
 
