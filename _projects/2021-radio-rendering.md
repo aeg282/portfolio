@@ -13,27 +13,28 @@ For ENGRD 2020: Statics and Mechanics of Solids, I was tasked with designing a t
 
 For my design, I chose a Pratt bridge design which features 4 panels: 2 triangular panels on the ends and 2 square panels in the center. Each panel had a uniform width of 3 meters, and the truss itself had a height of 2.5 meters. The total 30 kN load was distributed among 2 of these trusses, making the total load per truss 15 kN. This load was then further distributed among each pin, with the middle pins carrying twice as much load as the outer ones.
 
-![FBD of bridge]({{ "/assets/images/FBD.png" | relative_url }})}
+![FBD of bridge]({{ "/assets/images/FBD.png" | relative_url }})
 
-Static equilibrium analysis was then performed on each pin. Self-weight was neglected in this initial analysis since I didn't yet have a baseline area for the cross section of each member. The max weight was noted to be 9.00 kN in compression.
+Static equilibrium analysis was then performed on each pin. Self-weight was neglected in this initial analysis since I didn't yet have a baseline area for the cross section of each member. The max load was noted to be 9.00 kN in compression.
 
-![FBD of bridge]({{ "/assets/images/pins-no-self-weight.png" | relative_url }})}
+![pins 1]({{ "/assets/images/pins-no-self-weight.png" | relative_url }})
 
+Next, I calculated a cross sectional shape and area based on the initial pin analysis results. Since buckling was not considered in this design per the scope of the project, there would have been no advantage to choosing a hollow tube, so I decided to choose a solid circular one. I chose structural steel as the material since we've worked with it a lot in class; it's relatively inexpensive and has a high strength-to-weight ratio. The required radius given the maximum load of 9.00 kN and allowable stress of 125 MPa was calculated to be 4.79 mm, which I decided to round up to 5 mm due to having not yet factored in the self-weight of the truss.
 
-For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
+![cross section]({{ "/assets/images/cross-section.png" | relative_url }})
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+I then used these dimensions and material properties to find the mass and weight of each type of member - horizontal, vertical, and diagonal. Half of the weight of each member was applied to each pin supporting it to obtain the effective load from weight per pin. These quantities were summed up to obtain the total mass and weight of one half of the bridge: 25.37 kg and 248.63 N, respectively.
 
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![mass]({{ "/assets/images/mass-and-weight.png" | relative_url }})
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+I redid the pin analysis, this time including the updated reactions from the overall weight of the bridge and adding the effective load from the weights of each member to each pin. These results ended up being only a bit higher than those from the initial analysis, showing that the applied load will typically overpower the load from the weight of the truss when using a realistic load case and material.
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+![mass]({{ "/assets/images/pins-self-weight.png" | relative_url }})
 
-I was inspired by this old radio when I made this rendering:
+Here are the results of these calculations displayed in a table, along with the updated FOS for the truss. 2.14 is within our allowable range of >2.0.
 
-![Photo of old radio]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+![mass]({{ "/assets/images/force-table-and-fos" | relative_url }})
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+Finally, the unit load method was used to check the overall deflection of the truss. Since the bridge is supported on either end, the maximum deflection occurs in the center. I placed a 1 kN load at that point and calculated the forces in each member, omitting zero force members for simplicity. The final results were displayed in a table. Using these values, I used the unit load formula for deflection to find delta. With a maximum deflection of 11.99 mm, this truss design meets the deflection requirement of >25 mm, thus meeting all of the given design requirements.
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+If I were to iterate upon this design, I would consider choosing thinner beams for the members that don't carry as much load. I based this design on the maximum load and applied that cross sectional area to every beam, however, this is technically unnecessary and slightly inefficient. I would also consider looking into different materials I could use; if given an unlimited budget, I could pick a material with an even higher strength to weight ratio than structural steel, leading to a lighter and thus more efficient design.
